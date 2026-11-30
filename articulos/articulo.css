@@ -88,6 +88,15 @@ body:has(> .hero-articulo) main{
 }
 .articulo a{color:#2f5d50}
 .articulo a:hover{color:#1f3f36}
+/* Los botones de compra van sobre fondo verde: no heredar el color de los enlaces. */
+.articulo a.boton,
+.articulo a.boton:visited,
+.articulo a.boton:hover,
+.articulo a.boton-corto,
+.articulo a.boton-corto:visited,
+.articulo a.boton-corto:hover{
+  color:#fff;
+}
 
 .entradilla{
   max-width:40rem;
