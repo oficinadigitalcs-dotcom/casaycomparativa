@@ -14,6 +14,7 @@
 <meta property="og:image" content="https://casaycomparativa.com/iluminacion/img/cabecera.jpg">
 <link rel="stylesheet" href="../estilos.css">
 <link rel="stylesheet" href="../articulos/articulo.css">
+<link rel="stylesheet" href="test-luz.css">
 <style>
 h3{color:#2f5d50;margin:.2rem 0 .4rem;font-size:1.1rem}
 .aviso{background:#fff;border:1px solid #e6e1d9;border-left:4px solid #2f5d50;border-radius:8px;padding:.6rem .9rem;font-size:.86rem;margin:1rem 0;color:#555;max-width:40rem}
@@ -111,6 +112,8 @@ h3{color:#2f5d50;margin:.2rem 0 .4rem;font-size:1.1rem}
 
 <main><div class="contenedor articulo">
 
+<p class="tl-cta-top"><a class="tl-boton" href="#test-luz">Haz el test: ¿qué luz necesitas?</a></p>
+
 <div class="entradilla">
 <p>La luz cambia cómo se siente una casa: la cena cálida en el salón, el escritorio que no cansa la vista, el pasillo que se ilumina solo de noche. Hemos buscado en Amazon.es focos, plafones, lámparas de mesa y luces con mando, y los hemos ordenado para que elijas el ambiente que quieres.</p>
 <p>Al elegir nos fijamos en la clase energética de la ficha, en la vida útil y en que los envíe Amazon. Lo que la ficha no dice, lo dejamos en <span class="sindato">sin dato</span>.</p>
@@ -121,10 +124,22 @@ h3{color:#2f5d50;margin:.2rem 0 .4rem;font-size:1.1rem}
 </div>
 
 
+<div id="test" class="ancla-test" tabindex="-1"></div>
+<section class="test-luz" id="test-luz" aria-labelledby="test-luz-titulo">
+<h2 id="test-luz-titulo">¿No sabes qué luz necesitas?</h2>
+<div class="tl-intro">
+<p>Cuatro preguntas rápidas: cuántos metros tiene la habitación, para qué la usas y cuánta luz natural entra. Te decimos qué luz buscar y qué productos de esta página te pueden encajar.</p>
+<button type="button" class="tl-boton" id="tl-empezar">Haz el test: ¿qué luz necesitas?</button>
+<noscript><p>El test necesita JavaScript. Mientras tanto, tienes la guía por habitaciones justo debajo.</p></noscript>
+</div>
+<div class="tl-app" id="tl-app" hidden aria-live="polite"></div>
+</section>
+
 <section class="guia-elegir" id="como-elegir" aria-labelledby="como-elegir-titulo">
 <h2 id="como-elegir-titulo">Cómo elegir la luz para cada habitación</h2>
 <p>Elegir la luz de casa no es solo mirar el precio ni los vatios de la caja. Importa lo grande que es la habitación, cuánto sol entra por la ventana y, sobre todo, lo que haces en ella: no es lo mismo la cena en el salón que leer en la cama, cocinar o trabajar en el escritorio.</p>
 <p class="guia-firma">El equipo de Casa y Comparativa</p>
+<p><a href="#test-luz">O haz el test y te decimos qué luz te conviene</a>.</p>
 
 <h3 id="tres-claves">Tres cosas que mirar antes de comprar</h3>
 <div class="claves">
@@ -426,6 +441,7 @@ h3{color:#2f5d50;margin:.2rem 0 .4rem;font-size:1.1rem}
 </aside>
 </div></main>
 <footer><div class="contenedor">Casa y comparativa · Comparativas honestas de productos para el hogar · <a href="../">casaycomparativa.com</a></div></footer>
+<script src="test-luz.js" defer></script>
 <script data-goatcounter="https://casaycomparativa.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>
