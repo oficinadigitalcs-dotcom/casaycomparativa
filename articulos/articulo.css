@@ -212,3 +212,69 @@ hr.separador,
   word-break:break-word;
 }
 .articulo img{max-width:100%}
+
+
+/* Subtítulos: no quedan huérfanos al pie de página; se quedan con el primer párrafo */
+.sigue-titulo{
+  break-inside: avoid;
+  page-break-inside: avoid;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+.articulo h2,
+.articulo h3{
+  break-after: avoid;
+  page-break-after: avoid;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  hyphens: none;
+  -webkit-hyphens: none;
+  text-wrap: balance;
+}
+.articulo h2 + p,
+.articulo h3 + p,
+.sigue-titulo + p,
+.sigue-titulo + figure,
+.articulo h2 + figure{
+  break-before: avoid;
+  page-break-before: avoid;
+}
+.foto-articulo.panoramica img{
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+}
+
+/* Cabecera de este artículo en 16:9, más luminosa */
+.hero-articulo.ratio-16-9 img{
+  aspect-ratio: 16 / 9;
+  min-height: 16rem;
+  max-height: 34rem;
+  object-position: center 50%;
+}
+
+@media (max-width: 700px){
+  .hero-articulo.ratio-16-9 img{
+    min-height: 13.5rem;
+    max-height: none;
+  }
+  body:has(.ratio-16-9) .articulo h2{
+    font-size: 1.2rem;
+    line-height: 1.28;
+    margin-top: 2rem;
+  }
+}
+
+@media print{
+  .articulo h2,
+  .articulo h3,
+  .sigue-titulo{
+    break-after: avoid-page;
+    page-break-after: avoid;
+  }
+  .sigue-titulo{
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+}
