@@ -3,7 +3,7 @@
    No se muestran precios. Lúmenes = lux × m² (cálculo simple). */
 (function () {
   'use strict';
-  var TAG = 'almanorel-21';
+  var TAG = 'cyiluminacion-21';
 
   /* ---------- Productos (datos de esta misma página) ----------
      tipo: techo | empotrable | bombilla | mesa | ambiente | sensor
