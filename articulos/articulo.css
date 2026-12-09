@@ -278,3 +278,19 @@ hr.separador,
     page-break-inside: avoid;
   }
 }
+
+/* Recuadros explicativos (mismo lenguaje visual que blockquote / cita-destacada) */
+.recuadro{
+  margin:1.6rem 0;
+  padding:1rem 1.25rem 1.05rem;
+  max-width:40rem;
+  background:#fbf9f4;
+  border:1px solid #e6e1d9;
+  border-left:4px solid #2f5d50;
+  border-radius:0 12px 12px 0;
+}
+.recuadro p{margin:.55rem 0}
+.recuadro p:first-child{margin-top:0}
+.recuadro p:last-child{margin-bottom:0}
+.recuadro__titulo{color:#1f3f36;font-size:1.05rem}
+.recuadro p strong{color:#1f3f36}
