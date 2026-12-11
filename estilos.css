@@ -85,3 +85,38 @@ footer{border-top:1px solid #e6e1d9;padding:1.25rem 0;font-size:.85rem;color:#77
   .bloque-tiktok a.bloque-tiktok__boton{display:flex;width:100%}
   .bloque-tiktok a.bloque-tiktok__perfil{justify-content:center;text-align:center}
 }
+
+/* Bloque 2 (11 dic 2026): resumen rápido, tabla comparativa, distintivos y enlaces internos */
+.sindato{color:#8a6d3b;font-style:italic}
+.resumen-rapido{background:#e9f1ee;border-radius:12px;padding:1rem 1.2rem;margin:1rem 0 1.4rem;max-width:40rem}
+.resumen-rapido strong.titulo{display:block;color:#1f3f36;font-size:1.05rem;margin-bottom:.3rem}
+.resumen-rapido li{font-size:.95rem;line-height:1.5}
+.tabla-rapida-envoltorio{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0 .4rem;background:#fff;border:1px solid #e6e1d9;border-radius:12px;max-width:100%}
+.tabla-rapida-envoltorio:focus{outline:2px solid #2f5d50;outline-offset:2px}
+.tabla-rapida{width:100%;min-width:680px;border-collapse:collapse;font-size:.88rem;line-height:1.4}
+.tabla-rapida caption{caption-side:top;text-align:left;font-weight:700;color:#1f3f36;padding:.7rem .8rem .3rem;font-size:.95rem}
+.tabla-rapida th,.tabla-rapida td{border-top:1px solid #e6e1d9;padding:.5rem .65rem;text-align:left;vertical-align:top}
+.tabla-rapida thead th{background:#e9f1ee;color:#1f3f36;font-weight:700;white-space:nowrap}
+.tabla-rapida tbody th{font-weight:600;color:#1f3f36}
+.tabla-rapida tbody th a{color:#2f5d50}
+.tabla-rapida tbody tr:nth-child(even) td,.tabla-rapida tbody tr:nth-child(even) th{background:#faf8f5}
+.tabla-rapida .distintivo{margin:.25rem 0 0}
+.tabla-rapida-nota{font-size:.82rem;color:#666;margin:.2rem 0 1.6rem;max-width:40rem}
+.distintivo{display:inline-block;align-self:flex-start;width:auto;max-width:100%;border-radius:999px;padding:.12rem .6rem;font-size:.74rem;font-weight:700;line-height:1.4;margin:0 0 .45rem;white-space:normal}
+.distintivo--probado{background:#1f3f36;color:#fff}
+.distintivo--probado::before{content:"✓ "}
+.distintivo--caracteristicas{background:#fff;color:#2f5d50;border:1px solid #b9d1c8}
+.leyenda-distintivos{font-size:.84rem;color:#555;line-height:1.6;margin:.6rem 0 1rem;max-width:40rem}
+.leyenda-distintivos .distintivo{margin:0 .2rem .2rem 0;vertical-align:middle}
+.relacionados{background:#fff;border:1px solid #e6e1d9;border-left:4px solid #c2703d;border-radius:12px;padding:1rem 1.15rem;margin:2.2rem 0 1.2rem;max-width:40rem}
+.relacionados p.relacionados__titulo{max-width:none;color:#1f3f36;font-weight:700;font-size:1.05rem;margin:0 0 .4rem}
+.relacionados ul{margin:0;padding-left:1.1rem}
+.relacionados li{margin:.3rem 0;line-height:1.45}
+.relacionados a{color:#2f5d50;font-weight:600}
+.serie-nav{display:flex;flex-wrap:wrap;gap:.6rem;margin:2rem 0 1rem;max-width:40rem}
+.serie-nav a{flex:1 1 12rem;display:flex;flex-direction:column;justify-content:center;min-height:44px;background:#fff;border:1px solid #e6e1d9;border-radius:10px;padding:.6rem .9rem;color:#1f3f36;text-decoration:none;font-weight:600;line-height:1.35}
+.serie-nav a:hover{border-color:#2f5d50}
+.serie-nav a small{font-weight:400;color:#666;font-size:.8rem}
+.serie-nav a.serie-nav__siguiente{text-align:right}
+@media (max-width:600px){.serie-nav a,.serie-nav a.serie-nav__siguiente{flex-basis:100%;text-align:left}}
+.tabla-rapida th:first-child,.tabla-rapida td:first-child{min-width:9.5rem;hyphens:manual}
