@@ -137,3 +137,9 @@ footer{border-top:1px solid #e6e1d9;padding:1.25rem 0;font-size:.85rem;color:#77
 .selector-idioma__actual{color:#1f3f36;font-weight:700;padding:.05rem .2rem}
 .selector-idioma__sep{color:#b5b0a8;font-weight:400}
 footer .selector-idioma{margin-left:.35rem;vertical-align:middle;font-size:.8rem;padding:.12rem .45rem}
+
+/* Ajustes 25 dic 2026: periodicidad de la serie y enlace RSS */
+.serie-periodicidad{margin:.1rem 0 .9rem;color:var(--acento);font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+.serie-periodicidad--capitulo{margin:1.6rem 0 .5rem;font-size:.75rem}
+.serie-rss{margin:.9rem 0 0;font-size:.85rem;color:#555}
+.serie-rss a{color:var(--verde);font-weight:600}
